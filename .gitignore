@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.DS_Store
+synth_data/
+queries.csv
+parquet_reorg.toml
+*.parquet
